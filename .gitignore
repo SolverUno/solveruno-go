@@ -1,0 +1,11 @@
+# Build output
+bin/
+*.exe
+*.test
+*.out
+coverage.*
+
+# Editors
+.idea/
+.vscode/
+.DS_Store
