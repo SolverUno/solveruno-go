@@ -19,7 +19,6 @@ go get github.com/SolverUno/solveruno-go@v0.1.0
 ```
 
 Requires Go 1.22 or newer. The module uses only the standard library (`net/http`, `context`).
-A release on pkg.go.dev is planned; until then install from this repository.
 
 ## Quick start (sandbox)
 
